@@ -5,5 +5,7 @@ allowBuilds:
   esbuild: true
   unrs-resolver: true
 overrides:
-  glob@>=9.0.0 <=14.0.1: ^14.0.2
+  glob@<=14.0.5: ^14.0.6
   minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
+  test-exclude@^6.0.0: ^7.0.2
