@@ -9,8 +9,8 @@ Use it for nested options, searchable dropdowns, checkboxes, and multi-select in
 - Typescript support
 
 Build data:
-- react-treeselectjs.mjs  3.43 kB │ gzip: 1.32 kB
-- react-treeselectjs.umd.js  3.63 kB │ gzip: 1.51 kB
+- react-treeselectjs.mjs  3.41 kB │ gzip: 1.31 kB
+- react-treeselectjs.umd.js  3.62 kB │ gzip: 1.50 kB
 - react-treeselectjs.css  8.43 kB │ gzip: 1.56 kB
 
 **Live Demo:** https://dipson88.github.io/treeselectjs/

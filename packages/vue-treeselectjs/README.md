@@ -9,8 +9,8 @@ Use it for nested options, searchable dropdowns, checkboxes, and multi-select in
 - Typescript support
 
 Bundle sizes:
-- vue-treeselectjs.mjs  4.38 kB │ gzip: 1.54 kB
-- vue-treeselectjs.umd.js  4.15 kB │ gzip: 1.63 kB
+- vue-treeselectjs.mjs  4.36 kB │ gzip: 1.52 kB
+- vue-treeselectjs.umd.js  4.14 kB │ gzip: 1.62 kB
 - vue-treeselectjs.css  8.49 kB │ gzip: 1.58 kB
 
 **Live Demo:** https://dipson88.github.io/treeselectjs/
